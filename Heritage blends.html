@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Updated Title -->
+    <title>Heritage Blends by Syed Haider Mansoor | Premium Nicotine-Free</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Tailwind Configuration for Earthy/Premium Look */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-cream': '#FAF7F0', /* Soft, light beige */
+                        'brand-gold': '#B8860B', /* Darker gold/ochre accent */
+                        'brand-olive': '#556B2F', /* Deep olive green for botanical touch */
+                        'brand-text': '#2E353B', /* Dark text */
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'], /* For titles */
+                    },
+                }
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-brand-cream font-sans text-brand-text antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/90 shadow-lg sticky top-0 z-10 backdrop-blur-sm">
+        <div class="container mx-auto p-4 flex justify-between items-center max-w-7xl">
+            <!-- Updated Header Brand Name -->
+            <h1 class="text-xl md:text-2xl font-serif text-brand-gold">
+                Heritage Blends by Syed Haider Mansoor
+            </h1>
+            <nav class="flex-shrink-0">
+                <!-- Ingredients List link -->
+                <a href="#ingredients" class="text-sm font-semibold hover:text-brand-gold transition duration-200 ml-4">Ingredients List</a>
+                <!-- Shop Now button remains -->
+                <a href="#" class="text-sm font-semibold bg-brand-gold text-white px-3 py-1.5 rounded-full ml-6 hover:bg-opacity-90 transition duration-200 shadow-md">Shop Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 md:py-24 text-center bg-brand-olive text-white shadow-xl">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-4xl sm:text-6xl font-serif font-bold mb-4">
+                The Nicotine-Free Ritual
+            </h2>
+            
+            <p class="text-xl font-serif text-brand-gold mb-8">
+                A Business Idea by Syed Haider Mansoor
+            </p>
+            
+            <p class="text-lg mb-8 font-light max-w-2xl mx-auto">
+                Experience the familiar comfort without the compromise. Our premium blends offer a **nicotine-free, tobacco-free** alternative, meticulously crafted from the finest organic botanicals. Blending heritage with modern wellness.
+            </p>
+            <div class="space-x-4">
+                <a href="#flavours" class="inline-block bg-brand-gold text-brand-text font-bold py-3 px-8 rounded-lg shadow-xl hover:bg-yellow-700 transition duration-300">
+                    Explore Blends
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flavours Section -->
+    <section id="flavours" class="py-16 md:py-24">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <h3 class="text-4xl font-serif font-bold text-center mb-4 text-brand-text">
+                Our Exquisite Flavour Portfolio
+            </h3>
+            <p class="text-center text-lg text-stone-500 mb-12">
+                20-stick packs featuring single-origin herbal blends, organic wrapping, and an optional activated-carbon filter.
+            </p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Flavour Card 1: Classic -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-brand-gold/40 transition duration-300 transform hover:-translate-y-1 border-t-4 border-brand-gold">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="text-4xl text-brand-olive">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M6 9l6-6 6 6M6 15l6 6 6-6" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-serif font-bold text-brand-text">The Original Classic</h4>
+                    </div>
+                    <p class="text-stone-600 mb-4">
+                        A smooth, refined blend featuring **Chamomile and Corn Silk**. Offers a mild, pure, and satisfying smoke for the familiar ritual without any added flavouring.
+                    </p>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-bold text-brand-gold">PKR 450</span>
+                        <a href="#" onclick="console.log('Classic Buy Now clicked');" class="bg-brand-gold text-white font-semibold px-4 py-2 rounded-lg shadow-lg hover:bg-brand-gold/90 transition duration-200">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Flavour Card 2: Mint -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-brand-gold/40 transition duration-300 transform hover:-translate-y-1 border-t-4 border-brand-olive">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="text-4xl text-brand-olive">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25v10.125a3.75 3.75 0 01-3.75 3.75H8.25a3.75 3.75 0 01-3.75-3.75V8.25m15 0a.75.75 0 00-.75-.75H4.5a.75.75 0 00-.75.75m15 0a.75.75 0 01-.75.75H4.5a.75.75 0 01-.75-.75m0 0V5.25A2.25 2.25 0 016 3h3.75m6 0h2.25a2.25 2.25 0 012.25 2.25v1.5M12 10.5h.008v.008H12zm0 3h.008v.008H12zm0 3h.008v.008H12z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-serif font-bold text-brand-text">Arctic Mint Breeze</h4>
+                    </div>
+                    <p class="text-stone-600 mb-4">
+                        Infused with real **Mint leaves** and a subtle cooling essence. Provides a crisp, refreshing sensation perfect for a stimulating, clean experience.
+                    </p>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-bold text-brand-gold">PKR 450</span>
+                        <a href="#" onclick="console.log('Mint Buy Now clicked');" class="bg-brand-gold text-white font-semibold px-4 py-2 rounded-lg shadow-lg hover:bg-brand-gold/90 transition duration-200">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Flavour Card 3: Vanilla -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-brand-gold/40 transition duration-300 transform hover:-translate-y-1 border-t-4 border-brand-gold">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="text-4xl text-brand-gold">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.006-4.312 2.733-.715-1.727-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-serif font-bold text-brand-text">Madagascar Vanilla</h4>
+                    </div>
+                    <p class="text-stone-600 mb-4">
+                        A touch of warmth and sweetness with a natural **Vanilla** essence. Rich, aromatic, and provides a comforting, slightly decadent ritual.
+                    </p>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-bold text-brand-gold">PKR 480</span>
+                        <a href="#" onclick="console.log('Vanilla Buy Now clicked');" class="bg-brand-gold text-white font-semibold px-4 py-2 rounded-lg shadow-lg hover:bg-brand-gold/90 transition duration-200">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Flavour Card 4: Clove -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-brand-gold/40 transition duration-300 transform hover:-translate-y-1 border-t-4 border-brand-olive">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="text-4xl text-brand-olive">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 5.485 8.217 8.217 0 0012 2.25c2.348 0 4.556.76 6.318 2.031z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-serif font-bold text-brand-text">Spiced Clove Delight</h4>
+                    </div>
+                    <p class="text-stone-600 mb-4">
+                        The timeless, bold flavour of **Clove**, providing a rich and intensely satisfying spicy aroma. A sophisticated choice for an evening ritual.
+                    </p>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-bold text-brand-gold">PKR 450</span>
+                        <a href="#" onclick="console.log('Clove Buy Now clicked');" class="bg-brand-gold text-white font-semibold px-4 py-2 rounded-lg shadow-lg hover:bg-brand-gold/90 transition duration-200">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Flavour Card 5: Rose & Lemongrass -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-brand-gold/40 transition duration-300 transform hover:-translate-y-1 border-t-4 border-brand-gold">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="text-4xl text-brand-gold">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v6M12 9l3-3m-3 3l-3-3" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-serif font-bold text-brand-text">Rose & Lemongrass Zest</h4>
+                    </div>
+                    <p class="text-stone-600 mb-4">
+                        A delicate, fragrant blend of **Rose petals and zesty Lemongrass**. A light and refreshing experience, perfect for social settings.
+                    </p>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-bold text-brand-gold">PKR 480</span>
+                        <a href="#" onclick="console.log('Rose/Lemongrass Buy Now clicked');" class="bg-brand-gold text-white font-semibold px-4 py-2 rounded-lg shadow-lg hover:bg-brand-gold/90 transition duration-200">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Flavour Card 6: Cinnamon -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-brand-gold/40 transition duration-300 transform hover:-translate-y-1 border-t-4 border-brand-olive">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="text-4xl text-brand-olive">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M6 9l6-6 6 6m-6 6l-6 6 6-6" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-serif font-bold text-brand-text">Warm Cinnamon Hearth</h4>
+                    </div>
+                    <p class="text-stone-600 mb-4">
+                        The comforting warmth of **Cinnamon**, perfectly balanced with the herbal base. A cozy, inviting blend for relaxation and contemplation.
+                    </to>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-bold text-brand-gold">PKR 450</span>
+                        <a href="#" onclick="console.log('Cinnamon Buy Now clicked');" class="bg-brand-gold text-white font-semibold px-4 py-2 rounded-lg shadow-lg hover:bg-brand-gold/90 transition duration-200">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us/Our Story Section (About) -->
+    <section id="about" class="bg-white py-16 md:py-24 shadow-inner">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="lg:w-full max-w-5xl mx-auto">
+                
+                <h3 class="text-4xl font-serif font-bold mb-4 text-brand-text text-center">
+                    Purity, Process, and Promise (Our Story)
+                </h3>
+                <p class="text-lg text-stone-600 mb-6 text-center">
+                    Our commitment to quality starts with meticulous sourcing of botanicals. We combine local authenticity with world-class consistency, ensuring every pack meets a premium standard.
+                </p>
+
+                <ul class="space-y-3 mb-8 max-w-2xl mx-auto">
+                    <li class="flex items-center text-stone-700">
+                        <span class="text-brand-gold mr-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4.0-5.5z" clip-rule="evenodd" /></svg>
+                        </span>
+                        **Nicotine & Tobacco Free:** Focuses on the ritual, not the addiction.
+                    </li>
+                    <li class="flex items-center text-stone-700">
+                        <span class="text-brand-gold mr-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4.0-5.5z" clip-rule="evenodd" /></svg>
+                        </span>
+                        **Organic Labeling:** Commitment to clean, sustainable ingredients.
+                    </li>
+                    <li class="flex items-center text-stone-700">
+                        <span class="text-brand-gold mr-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4.0-5.5z" clip-rule="evenodd" /></svg>
+                        </span>
+                        **Premium Experience:** Targeting the sophisticated lifestyle consumer.
+                    </li>
+                </ul>
+
+                <p class="text-sm italic mt-8 text-stone-500 text-center">
+                    This initiative is championed by **Syed Haider Mansoor**.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredient List Page/Section -->
+    <section id="ingredients" class="py-16 md:py-24 bg-brand-cream border-t-2 border-brand-gold/30">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <h3 class="text-4xl font-serif font-bold mb-4 text-brand-text text-center">
+                Full Ingredient Purity Pledge
+            </h3>
+            <p class="text-center text-lg text-stone-600 mb-12">
+                We use only pure, natural, and certified organic botanicals. Every ingredient is sourced for its quality and traditional use.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                
+                <div>
+                    <h4 class="text-2xl font-serif font-semibold text-brand-olive mb-3">Core Base Blend (All Flavours)</h4>
+                    <p class="text-stone-700 mb-4">The foundation of our herbal sticks, designed for a smooth, consistent experience.</p>
+                    <ul class="list-disc list-inside space-y-2 text-stone-600 pl-4">
+                        <li>**Marshmallow Leaf (Althaea officinalis):** Provides a smooth, neutral burn.</li>
+                        <li>**Mullein Leaf (Verbascum thapsus):** Traditionally used to support the respiratory system.</li>
+                        <li>**Corn Silk (Zea mays):** Adds body and texture to the blend.</li>
+                        <li>**Organic Hemp Paper:** Used for rolling, ensuring a natural, non-processed wrap.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-2xl font-serif font-semibold text-brand-olive mb-3">Flavour & Aromatic Infusions</h4>
+                    <p class="text-stone-700 mb-4">Naturally dried herbs and botanicals for exquisite aroma and taste, never synthetic flavouring.</p>
+                    <ul class="list-disc list-inside space-y-2 text-stone-600 pl-4">
+                        <li>**Classic Blend:** Chamomile (Matricaria recutita).</li>
+                        <li>**Arctic Mint Breeze:** Dried Mint Leaves (Mentha) and natural Mint essence.</li>
+                        <li>**Madagascar Vanilla:** Natural Vanilla Bean Extract.</li>
+                        <li>**Spiced Clove Delight:** Ground Clove Buds (Syzygium aromaticum).</li>
+                        <li>**Rose & Lemongrass:** Dried Rose Petals and Lemongrass (Cymbopogon).</li>
+                        <li>**Warm Cinnamon Hearth:** Ground Cinnamon Bark (Cinnamomum verum).</li>
+                    </ul>
+                </div>
+
+            </div>
+            
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-brand-olive text-white py-10">
+        <div class="container mx-auto px-4 max-w-7xl text-center">
+            <!-- Updated Footer Brand Name -->
+            <h5 class="text-2xl font-serif text-brand-gold mb-2">Heritage Blends by Syed Haider Mansoor</h5>
+            <p class="text-sm text-stone-300 mb-6">A cleaner ritual for the modern enthusiast.</p>
+            <div class="flex justify-center space-x-6 text-sm">
+                <a href="#" class="hover:text-brand-gold transition duration-200">Privacy Policy</a>
+                <a href="#" class="hover:text-brand-gold transition duration-200">Terms of Service</a>
+                <a href="#" class="hover:text-brand-gold transition duration-200">Contact Us</a>
+            </div>
+            <!-- Updated Copyright -->
+            <p class="mt-8 text-xs text-stone-400">
+                &copy; 2025 Heritage Blends by Syed Haider Mansoor. For Adult Use Only.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
